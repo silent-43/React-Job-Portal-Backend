@@ -1,5 +1,5 @@
 import express from "express";
-import dbConnection  from "./database/dbConnection.js";
+import dbConnection from "./database/dbConnection.js";
 import jobRouter from "./routes/jobRoutes.js";
 import userRouter from "./routes/userRoutes.js";
 import applicationRouter from "./routes/applicationRoutes.js";
@@ -12,6 +12,13 @@ import fileUpload from "express-fileupload";
 const app = express();
 // config({ path: "./config/config.env" });
 config();
+
+app.get("/", (req, res) => {
+  res.json({
+    success: true,
+    message: "CareerConnect Backend is Live 🚀",
+  });
+});
 
 app.use(
   cors({
