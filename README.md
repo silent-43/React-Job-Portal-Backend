@@ -7,7 +7,7 @@ A RESTful backend API for the CareerConnect Job Portal built using Node.js, Expr
 ## 🚀 Live API
 
 Backend API:
-https://your-backend.onrender.com
+https://careerconnect-backend-wedf.onrender.com/
 
 Frontend:
 https://your-frontend.vercel.app
