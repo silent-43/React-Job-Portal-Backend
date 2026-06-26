@@ -9,4 +9,5 @@ router.post("/login", login);
 router.get("/logout", logout);
 router.get("/getuser", isAuthenticated, getUser);
 
+
 export default router;
